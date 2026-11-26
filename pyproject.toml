@@ -1,0 +1,11 @@
+[project]
+name = "openai-gym"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "dezero>=0.0.13",
+    "gym>=0.26.2",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pygame>=2.6.1",
+]
